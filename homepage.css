@@ -1,0 +1,146 @@
+/* ===== HOME PAGE ONLY ===== */
+
+/* Hero Section */
+.home-hero {
+  background: linear-gradient(
+      rgba(39, 174, 96, 0.85),
+      rgba(39, 174, 96, 0.85)
+    ),
+    url("../images/farm.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 100px 20px;
+  color: white;
+  text-align: center;
+}
+
+.home-hero h1 {
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.home-hero p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.6;
+  opacity: 0.95;
+}
+
+/* Call to Action Buttons */
+.home-buttons {
+  margin-top: 30px;
+}
+
+.home-buttons a {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background: white;
+  color: #27ae60;
+}
+
+.btn-primary:hover {
+  background: #eafaf1;
+}
+
+.btn-secondary {
+  border: 2px solid white;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background: white;
+  color: #27ae60;
+}
+
+/* About Section */
+.home-about {
+  max-width: 1000px;
+  margin: 60px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  padding: 0 20px;
+}
+
+.home-about-text h2 {
+  color: #27ae60;
+  margin-bottom: 15px;
+}
+
+.home-about-text p {
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+.home-about-box {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.home-about-box:hover {
+  transform: translateY(-5px);
+}
+
+.home-about-box h3 {
+  color: #27ae60;
+  margin-bottom: 10px;
+}
+
+/* Features Section */
+.home-features {
+  background: #f4f9f4;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.home-features h2 {
+  color: #27ae60;
+  margin-bottom: 40px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.feature-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.07);
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+}
+
+.feature-card h4 {
+  margin-bottom: 10px;
+  color: #27ae60;
+}
+
+/* Footer */
+.home-footer {
+  background: #27ae60;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 50px;
+}

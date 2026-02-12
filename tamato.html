@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order Tomato</title>
+  <link rel="stylesheet" href="tamato.css">
+</head>
+<body>
+
+<div class="order-page">
+
+  <!-- LEFT: PRODUCT DETAILS -->
+  <div class="order-summary">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/88/Bright_red_tomato_and_cross_section02.jpg" width="250">
+
+    <h3>Tomato</h3>
+    <p>Fresh organic tomatoes directly from farmers</p>
+
+    <div class="price">₹30 / kg</div>
+  </div>
+
+  <!-- RIGHT: ORDER FORM -->
+  <div class="order-form">
+    <h3>Place Your Order</h3>
+
+    <form id="orderForm">
+
+      <input type="number" id="quantity" placeholder="Quantity (kg)" min="1" required>
+
+      <input type="text" id="name" placeholder="Customer Name" required>
+
+      <input type="tel" id="mobile" placeholder="Mobile Number" required>
+
+      <textarea id="address" placeholder="Delivery Address" required></textarea>
+
+      <div class="total-box">
+        <span>Total Amount</span>
+        <span>₹30 per kg</span>
+      </div>
+
+      <button type="submit">Place Order</button>
+
+    </form>
+  </div>
+
+</div>
+
+<!-- ================= BACKEND CONNECTION SCRIPT ================= -->
+<script>
+document.getElementById("orderForm").addEventListener("submit", async function(e) {
+    e.preventDefault();
+
+    const orderData = {
+        customerName: document.getElementById("name").value,
+        productName: "Tomato",
+        quantity: document.getElementById("quantity").value,
+        address: document.getElementById("address").value,
+        phone: document.getElementById("mobile").value
+    };
+
+    try {
+        const response = await fetch("http://localhost:5000/place-order", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify(orderData)
+        });
+
+        if (!response.ok) {
+            throw new Error("Server error");
+        }
+
+        const result = await response.json();
+
+        alert("✅ Order Placed Successfully!");
+        document.getElementById("orderForm").reset();
+
+    } catch (error) {
+        alert("❌ Cannot connect to backend. Make sure server is running.");
+        console.error("Error:", error);
+    }
+});
+</script>
+
+</body>
+</html>

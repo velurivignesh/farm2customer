@@ -1,0 +1,103 @@
+/* ===== PAYMENT PAGE ===== */
+
+.payment-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f4f9f4, #eafaf1);
+}
+
+.payment-card {
+  background: white;
+  width: 420px;
+  padding: 30px;
+  border-radius: 22px;
+  box-shadow: 0 18px 35px rgba(0,0,0,0.12);
+}
+
+/* Header */
+.payment-card h3 {
+  text-align: center;
+  color: #27ae60;
+  margin-bottom: 5px;
+}
+
+.payment-card p {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+/* Amount Box */
+.amount-box {
+  background: #f6fdf7;
+  padding: 18px;
+  border-radius: 14px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.amount-box span {
+  display: block;
+  font-size: 13px;
+  color: #777;
+}
+
+.amount-box h2 {
+  margin-top: 5px;
+  color: #27ae60;
+}
+
+/* UPI Input */
+.payment-card input {
+  width: 100%;
+  padding: 13px 14px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  margin-bottom: 18px;
+  transition: 0.3s;
+}
+
+.payment-card input:focus {
+  border-color: #27ae60;
+  box-shadow: 0 0 0 2px rgba(39,174,96,0.15);
+}
+
+/* Pay Button */
+.payment-card button {
+  width: 100%;
+  padding: 14px;
+  background: #27ae60;
+  border: none;
+  border-radius: 16px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.payment-card button:hover {
+  background: #1e8449;
+  transform: translateY(-2px);
+}
+
+/* UPI Apps */
+.upi-apps {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 22px;
+}
+
+.upi-apps img {
+  width: 45px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.upi-apps img:hover {
+  transform: scale(1.1);
+}

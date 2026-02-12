@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Payment Receipt</title>
+  <link rel="stylesheet" href="qrrecipt.css">
+</head>
+<body>
+
+<div class="receipt-page">
+
+  <div class="receipt-card">
+
+    <div class="receipt-header">
+      <h2>Payment Successful</h2>
+      <p>Farm2Customer Digital Receipt</p>
+    </div>
+
+    <div class="receipt-info">
+      <div class="receipt-row">
+        <span>Order ID</span>
+        <span>#ORD45218</span>
+      </div>
+      <div class="receipt-row">
+        <span>Vegetable</span>
+        <span>Tomato</span>
+      </div>
+      <div class="receipt-row">
+        <span>Quantity</span>
+        <span>2 Kg</span>
+      </div>
+      <div class="receipt-row">
+        <span>Payment Mode</span>
+        <span>UPI</span>
+      </div>
+    </div>
+
+    <div class="receipt-divider"></div>
+
+    <div class="receipt-amount">
+      <span>Total Amount</span>
+      <span>₹80</span>
+    </div>
+
+    <div class="qr-section">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAL4AAACUCAMAAAAanWP/AAAAaVBMVEX///8GCAcAAAD+/v4HBwfg4OAABQPy8vKrq6vg4uFycnKAgID5+fmurq6Wlpb19fXn5+dsbGyenp4eHh7Nzc0xMTFkZGSlpaU2NjYYGBjZ29pYWFiMjIzGxsZCQkK1t7YoKChOTk4REREdeo7oAAAPI0lEQVR4nO2dDYOjKA+Aq2htp9baar+sth3//498JUEJAgU6M3tz721ub6cKwjMUISSBXSxUWcfLKImcwrMs45Q/wVZxkiTxPiOlMPi/jCElxVtwD/5eZPt4KCA+s7FGjypJjS8EC0tih7zGZ/ijxLyiSk4uEnZ7SDiw92p04scfm5fyEb9u/ebBZYuZt3BR42+ECS0kdAQ/3vvX6MZv8t0LyRue6wV+G/d9H1+gkPwCF3tIqJ9J3ydVhykBNaakRje+I1vpxOdyxIsLXJwEPv98rb9U45fx0zl+NMfnv9GEP3zvU+sPKUb85h/Ej9z4U+vP8dPfiK90HqX1B+n/SOuzXanJDkZuA/4pzXg6vo7Fk8sd7mSi9flF1t15wqXDFB0/M9QIw+07+I/P20w+Hzb8J2ZAirLh0uGtHvAxfVPzhHojyprj22t8B3+lzx44U+r4ESZX0C3UaWsJsyZ+xi6W7UlZCr6xxjfxF9t4PnPHK0vro8RP2atBaZg9L/GjmdIg8LUao6HGxZut/1/EZ6NY8IeE34tPx78M8WlH3sPIlOsq26/AX/b7uZoVxYeHlBWmnEFxa2iNvwF/uEcF79Aq6wqUX9u09U/j68JzyddhUhrwcrFQlYbfiU9a/7XK9hf/Dfx5f4/sff8P4ptn3YWKz9j2eZdSoYIDny/6As+l7//x1mfK4wwGy3gLF5le5e/rPIqI+XTFUGn4i/8l/ITbh2Bg4T+SUPxkvnJz46s1Tm/be/iahOGDhOEbanwXfxX3V1VM+Czn/3FhbIY/PN4nDSQyG74y667i67zG89v4hpVnpo08bFVdLsfLcfhzuVyuS9lfc3zk8zjIs4AxyjVwmmp8e61ryqBPW2dt2kL88XE0U7U++PYa3zKUGIub4+tKg2j9CZ+X6IVvrfCn7TwO/GjAX3jgW+Vb8dcG/CUXC/5yacJnATWG4rNXYmh9NNAnS9r3c1Dqse9v+NVoou148TkLqHEdhN+eDy/k3M7s+wPxvS0Gae+xbP2swMwFCD5KPhc1e69GF766vDZJpOF/4CL8g4z7a8xbQsHbl0v1oBrd+D5isu/PZ12aK3ph5wmq8S/+9+Gn34sfIHTWPSn4UJZQ2dZwsaX4J0gY8UNrfCHl/sNb9vylZKyDRwqK33ZcHpjtARctxS/4I3v0LAbWaJ2XQVgWIGwobBi/x4sJf9k/q6q63nf8/u5+rfgVwReV5OE15syB7/h2tMxTefAB8YWxTfEs4uiouJDeqdGB/0UR+CCKb0vcMuD/Jvmn8c0aty1BE4Ef650nfo3PyM8XVbk6T25bYJmWXrlWkxh5rrDAumfDM1n2+eRX6qsrfIaEnt5CCPFqK+5N16tb3k5zEUNioSXcSu3xceCsm7puOsz24J9rOnDuoKzbg6J8QN4V/CrNnn/e4xJgRWtcO3qBYRJRphrHJGKatojB0eRZFHKEW2JVcOWfhfO6DZm2Uq4BKCKr1FLchpIp11xp4AkK/gVuCfyKL2rQyboo4pc1qiJ1Hie+pfWTJKH4sT++XFJa8N2tT1S2N1t/hh/Q+k5879ZX+j5dYiiiv7q57NXaciWSixrMtaJPcvxlXCA+rjwNfd+xoBf4cbFdjbI9t1w2B3lrTGk3POEBD6aY67zlTzSoAGGuDaScAP+ywVyQUMDngrR+9Al5WywFS2xplZlj5BFL4jW5hd5Axbgh5K6NFiKmAWcKURWZtkTAHZTFhm6hTG4yMsI2PjGnymMwW9TcY2LE5+pALPurGhSg5KIyGUoKXld8ofhUtYBRLFGNLq7JPwj/Tg1Q7+Irra/hz2xGLnmFP/lihZN2wgeP7YjPpmziy57jj2XJ1kdr0Fyxk0tKd6fxwRdIUse/0L6vtL5uoqXSGzvP9IbM+r4s8Sv4jzJN12kJ6Hk6yLq8gf+wHRLS8sF1srjCXLj04rmGJz7vmgy5hoQNtO6Rfx5yXXjCk84OH/zW8QCluAZ8B/44EyjLaxzRR79upOYyeldQRBCwMsXompEQHPeTL+KDDVY6h2J+kY74k3EWLbVk1l1aVAtpz8UnqF9XxS+grueX8SPvoACDnWeOP3tC8SzO8SHS7z+CT7qFij98x4mh83B8tfP44C8nceMPbeWL3xDVSIxV9dP26mKu0beVRPqrO8MXJe4U9W+ZvMQXKpsfPgyJaZpjYQmPea1AiYOBM00zUGXyRuTiF1kKA2c1DZw8l6X1a4iiPT7W6Shlp3nVp4GzGvL2Beb1olf1ixUZESs6bdHs43c0n7bM+HoMc2nFV9TqN8xTJMLAqPNQ0XQeG747pkFd1ATpPP8H+GxUklYyQGJS2UZVnkGuxXQT8avRZyjCUJMoNoTiVTQUbx2D2j1OWxCNPgariiWlfN5LdWO40lACJK71yIU/5V94Bxc1FVHZLCEZpCwQZRTDt81qTmFerwBb4MKwaInwBdzq3EABGaz2zmgya/jF9oC5kLU+y1VmS1eZZ7Us+CVx/Qj6E+twZXkmeQuyVjx7mkh7+MVbcmdahLN5iwnvCjH5LTZwq8KLJ/kODZ5Fg7y/VBdyJEYjlOlFQvyEmkAMO4eUvStmk5dqKFHwZ4aSyNtQ4ou/NLvmzPhy/DK45sz4chgoSIj0N+HPYxp+G/5T6/tCTxnjOEHQnEJHiwmfy3NsCjl373ekrHEZqI2HBJ/NTbSvh55dDXLaD3Jqm3qSbsPvndCoXWL6A1IOkLDpZN6mxXS82oPgsv4GuTpIP50xM2oYmHet459Pp/0oJ5dnMY25GzBpwCl4hguUZ7cbXXtMeAN3d0hpuWtx1z1l3vgMyU2ilAWKMSkrL8DjeMeK0f9Il/0Cf6d4Fp1WNjLV6NOWKoql4Uoy2+z7wuU42Xm4iDdEse/Tvh8ktjBUPzOVfbWFFmaxNLGYqah9/xvwnSrbb8SXX7hB51FFM1NN+HBL6Txy7ZD8aOeBd2/En97Gq3h1qezu/ZDQFzr+AV9dLKsmw8BVwedvaz++uj1PFsMAxRfV+uHvIH6ig+GZrTspj1aPkMBgi1TH/8R0fBI/Y5TGeVg3T/gp3BLaZw0XB8h76pcSf4vPe9HbjdGZwbuyJvkovlixPzFZ6RZkuUKCISYTrOiuS7I8xWmr98JXTbB0MtRtM7AnaFLBFXz8HZT9ugZ8JisZTdcr8hVSpcHXUGIVM76UcHyTbP8N+PYx5cfwdw6veqekJDb8HpI7SyWMWKvVvh+NOV4rDRA6WmAYA6sLGQhaHM5zOVAFqiQJq1tswRe5aGgCBqsWuFhsoJYWfAX9BiuGEosxl0tlk95r1OTFOqfqTFG6pOHo3daGb3hQrNwamT56FLDiM0OrhVhteYVkjErDZEh12nkUseLba6SrWGIUXk6bPzTTsaUw2fohZqov4JPWV/Gh4qC9K8oiXODDnUD8xBvfEL9vxI99lurKMpDq6H0YPlHGHPjlS4cIwZ+PdUZ8iOOqOnAQFryUJUZ2XRA/myzbQzo32jCWpdLcLYzeGwwGK9fc/3jU8FkpHylrxO9K+fhDx18DxdWFL3YwHWHTUQ+6xz7L5c6lluxJSmAcYGd9s9IKHkhh2xSiqFaLj2TKW8Feo6FzVrNbKj5y5Q7/9JiqWAdQWcWUQp222GK+4RVE0fcjHV9R/wSmfovgSy3s9cA54c8jDIToVhc84EZVF8hqizetAT/ylbH1g8zkR8209BLfVKV6TsNX8UOEhba+oUomtlxKfDnjBuCr9n2v0IwhD+2IN6pobGjKaJMnPkWUcbsxeYOUkeeDRhDYer3A387ZPPAbIuucPFLSlFzix7eaPNFC4MVnChc4cNId4WJLeJs2M8GhWsU/kueenjbOAPE4WktvauxiemH6dmP1wT+FD+1G8XUxWJgNu6WpeFuYvwHfFAD/F//b8enOIRP+M9bFB39peM6Fn20f3rKF0AXWwQGGByt+q58weCHeFaxxm83xl/1ee/LDvVgMkGZBB2JSMME3DdRiZ6MhOsVgaZh9Py77fvgettHjbWl9fYHsdbjT5HtXHnXMWt+zg1DB18UbP1gQ3+M8VPMZJQQ/+Tb8AJ0NDnMNOZtUbjsjF4pnUameafiefd/vdxAB8NrZerOT9mKCn6G6AivHHNSYtBUn/EnNaCFy6fgl1PW5tuGjlhUWhlq/3jpYU7c0ODH60eGcTJ7FDD2Lk1rNvYwGtzTjm6Oyktnw0YlxCcIP2bePNvlTKcC46M6heahL5Jy2VBtn9Z34qYrPX5YJ37p3RQnJ8MeHkAxfC/N7+DwCasSPIp+NT2b8LxvI38cXwYuIDwkzz6KOrxf8nfgsz+YHCmc5m+OzsfV5einA8PBheHV7PKL4jPiY6yRzqXK24udYvc/WmxG/05WtznYa6gV1KlTGbpj50T2GP/gZTf4XqrLd9OJvNvwe010qm/s0VDP+tKbDqum0RUxe03SYROQRKnLCV+N54rEj+uOHn4aqiGu54pC3wpHcJ4Mt/t34Qa1v3Dnkj88f/2n8s6kPk5nStFg09XpgpqIEQv4QPmN1YZEWjqY5tLZ0Kge0XN0O9CaceQOPH0IOuAk7FU+Y3jVhKc66jS2DknnoYhDPI2+N0Z6irPDDnbxeXbvwWdfDG4hyMYVewl4lUVb4wWbhZxISebF3xRs/CvUs/sWfpNT3/r7C5wL4bMLnYlD/fgA/H0+egJrhs1iT1erJFAtYYA2yRsNWvoar+xOP/uP0WFaz57eqAsuquGexD1EagvDrCy9fuE/bI3hG0RYIh2SgPD+EWg1gYhjA9AbD4wBflAXRczss6+J3wE240jDiQxjqU5tq1KnIsC9CiaKYAsviWbDqc0HSf6L16dabVnM2it/EdjaVISjg68uV7Vyb8cc3wZvxbTENEj96c7G41U+WMCgN09YbEz7f+TB9Nu6e0FqffRO+SRkzLFfwweap4RuUsRM9rgWHxExvfVFWI/CXb7Z+WWuCG6SV1n/cuZnsjqMMwR/q5/H/DXoWP2AvgHBG4udCWuymfzoDy+InMyYJfL7B40kEn+9Bi0VTBqvCnGj4roCYQn45s386I9K+vOiNaYuZDOy25YoZn0l8Yp7HF6aQDyaKi3t8bfRXP0jjtIrrn87wbX15Go31DHIqP32Yq8Rfzvy6fvhf9iwCvrOPufG5KCeDwVG6anB0QU86oCsMk3vBjP8/tfCuf+yVpLUAAAAASUVORK5CYII=" alt="QR Code">
+      <p>Scan QR to verify order</p>
+    </div>
+
+    <div class="payment-status status-success">
+      ✔ Payment Completed
+    </div>
+
+    <a href="homepage.html" class="receipt-btn">Back to Home</a>
+
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Live Price Update</title>
+  <link rel="stylesheet" href="liveprice.css">
+</head>
+<body>
+
+<div class="price-page">
+
+  <div class="price-title">
+    <h2>Live Vegetable Price Update</h2>
+    <p>Admin can update prices based on daily market</p>
+  </div>
+
+  <div class="price-container">
+
+    <table class="price-table">
+      <thead>
+        <tr>
+          <th>Vegetable</th>
+          <th>Current Price (₹/kg)</th>
+          <th>New Price</th>
+          <th>Action</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Tomato</td>
+          <td>₹40</td>
+          <td><input type="number" class="price-input" placeholder="₹"></td>
+          <td><button class="update-btn">Update</button></td>
+          <td><span class="price-status status-pending">Pending</span></td>
+        </tr>
+
+        <tr>
+          <td>Potato</td>
+          <td>₹30</td>
+          <td><input type="number" class="price-input" placeholder="₹"></td>
+          <td><button class="update-btn">Update</button></td>
+          <td><span class="price-status status-updated">Updated</span></td>
+        </tr>
+
+        <tr>
+          <td>Onion</td>
+          <td>₹35</td>
+          <td><input type="number" class="price-input" placeholder="₹"></td>
+          <td><button class="update-btn">Update</button></td>
+          <td><span class="price-status status-pending">Pending</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order Onion</title>
+  <link rel="stylesheet" href="onion.css">
+</head>
+<body>
+
+<div class="order-page">
+
+  <!-- LEFT: PRODUCT DETAILS -->
+  <div class="order-summary onion">
+    <img src="https://static.vecteezy.com/system/resources/previews/050/595/344/non_2x/onion-in-basket-isolate-on-white-background-png.png" alt="Onion">
+
+    <h3>Onion</h3>
+    <p>Fresh farm onions with long shelf life and natural taste</p>
+
+    <div class="price">₹40 / kg</div>
+  </div>
+
+  <!-- RIGHT: ORDER FORM -->
+  <div class="order-form">
+    <h3>Place Your Order</h3>
+
+    <form action="payment.html" method="get">
+      <!-- Hidden product info -->
+      <input type="hidden" name="product" value="Onion">
+      <input type="hidden" name="price" value="40">
+
+      <input
+        type="number"
+        name="quantity"
+        placeholder="Quantity (kg)"
+        min="1"
+        required
+      >
+
+      <input
+        type="text"
+        name="name"
+        placeholder="Customer Name"
+        required
+      >
+
+      <input
+        type="tel"
+        name="mobile"
+        placeholder="Mobile Number"
+        required
+      >
+
+      <textarea
+        name="address"
+        placeholder="Delivery Address"
+        required
+      ></textarea>
+
+      <div class="total-box">
+        <span>Total Amount</span>
+        <span>₹40 per kg</span>
+      </div>
+
+      <button type="submit">Proceed to Payment</button>
+    </form>
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+/* ===== HARVEST & FRESHNESS PAGE ===== */
+
+.freshness-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f3fff6, #e8f9ef);
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main Card */
+.freshness-card {
+  background: white;
+  max-width: 900px;
+  width: 100%;
+  padding: 35px;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+/* Header */
+.freshness-header {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.freshness-header img {
+  width: 140px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.freshness-header h2 {
+  color: #27ae60;
+  margin-bottom: 6px;
+}
+
+.freshness-header p {
+  font-size: 14px;
+  color: #666;
+}
+
+/* Info Grid */
+.freshness-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.fresh-box {
+  background: #f6fdf7;
+  padding: 16px;
+  border-radius: 14px;
+  font-size: 14px;
+}
+
+/* Status */
+.fresh-status {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  border-radius: 18px;
+  margin-bottom: 25px;
+}
+
+.fresh-status span {
+  font-size: 18px;
+}
+
+/* Status colors */
+.status-fresh {
+  background: #eafaf1;
+  border-left: 6px solid #27ae60;
+}
+
+.status-medium {
+  background: #fff6e5;
+  border-left: 6px solid #f39c12;
+}
+
+.status-old {
+  background: #fdecea;
+  border-left: 6px solid #e74c3c;
+}
+
+/* Tips */
+.fresh-tips {
+  background: #f9fdf9;
+  padding: 18px;
+  border-radius: 14px;
+  font-size: 14px;
+}
+
+.fresh-tips ul {
+  padding-left: 18px;
+}
+
+.fresh-tips li {
+  margin-bottom: 8px;
+}
+
+/* Button */
+.fresh-actions {
+  margin-top: 25px;
+  text-align: right;
+}
+
+.fresh-actions a {
+  text-decoration: none;
+  background: #27ae60;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 22px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.fresh-actions a:hover {
+  background: #1e8449;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .freshness-header {
+    flex-direction: column;
+    text-align: center;
+  }
+}
